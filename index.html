@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Zingy Music</title>
+  <style>
+    body { display:flex; justify-content:center; align-items:center; height:100vh; background:#fefefe; }
+    .icon { cursor:pointer; font-size:80px; }
+  </style>
+</head>
+<body>
+  <div class="icon" onclick="playMusic()">🎵</div>
+  <iframe id="musicPlayer" 
+          width="0" height="0" 
+          style="display:none;"
+          src="">
+  </iframe>
+
+  <script>
+    function playMusic() {
+      document.getElementById("musicPlayer").src =
+        "https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/van-duong-895275296/nhu-ng-lo-i-hu-a-bo-que-n-vu-x";
+    }
+  </script>
+</body>
+</html>
